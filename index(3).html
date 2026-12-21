@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2TZBCJ27TX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-2TZBCJ27TX');
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CINOS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M3NVFPX3"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+  <h1>CINOS<span id="day-number"></span></h1>
+  <div class="game-badge">Découvrez le film du jour ! 🎥</div>
+  <div class="streak-container">
+  <span class="flame">🔥</span>
+  <span id="streak-count">0</span>
+  <span class="streak-label"></span><br>
+</div>
+  <div id="grid"></div>
+  <div id="message"></div>
+  
+  <button id="share-btn" style="display: none;">Partager mon score 📋</button>
+  
+  <div id="keyboard"></div>
+
+  
+  <!-- Bouton fixe à gauche -->
+<button id="rules-btn" class="rules-btn">💡 Comment jouer ?</button>
+
+<!-- Panneau / Modale des règles -->
+<div id="rules-modal" class="rules-modal">
+  <div class="rules-content">
+    <button id="close-rules" class="close-rules">&times;</button>
+    <h3>Règles du jeu</h3>
+    <p>Vous avez 6 essais pour deviner le film du jour.</p>
+    
+    <div class="rules-examples">
+      <div class="rule-item">
+        <span class="cell-demo correct">R</span>
+        <span><strong>Rouge :</strong> La lettre est bien placée.</span>
+      </div>
+      <div class="rule-item">
+        <span class="cell-demo present">D</span>
+        <span><strong>Doré :</strong> La lettre est dans le mot, mais mal placée.</span>
+      </div>
+      <div class="rule-item">
+        <span class="cell-demo absent">N</span>
+        <span><strong>Noir :</strong> La lettre ne fait pas partie du mot.</span>
+      </div>
+    </div>
+  </div>
+</div>
+  <!-- Bouton Statistiques (à placer près de ton titre ou en haut à droite) -->
+<button id="stats-btn" class="icon-btn" title="Statistiques">📊</button>
+
+<!-- Modale des Statistiques -->
+<div id="stats-modal" class="modal">
+  <div class="modal-content">
+    <button id="close-stats" class="close-modal">&times;</button>
+    <h3>STATISTIQUES</h3>
+    
+    <div class="stats-summary">
+      <div class="stat-box">
+        <span id="stat-played" class="stat-number">0</span>
+        <span class="stat-label">Jouées</span>
+      </div>
+      <div class="stat-box">
+        <span id="stat-winrate" class="stat-number">0%</span>
+        <span class="stat-label">Victoires</span>
+      </div>
+      <div class="stat-box">
+        <span id="stat-streak" class="stat-number">0</span>
+        <span class="stat-label">Série en cours</span>
+      </div>
+      <div class="stat-box">
+        <span id="stat-max-streak" class="stat-number">0</span>
+        <span class="stat-label">Série max</span>
+      </div>
+    </div>
+
+    <div id="guess-distribution" class="guess-distribution">
+      <!-- Généré dynamiquement en JS -->
+    </div>
+  </div>
+</div>
+
+  <!-- Section des jeux Mutos -->
+<div class="more-games-container">
+  <h3>🎮 La galaxie des jeux Mutos</h3>
+  
+  <div class="games-grid">
+    <!-- Jeu actif (Le lien fonctionne) -->
+    <a href="https://mutos.netlify.app/" target="_blank" rel="noopener" class="game-card active-game">
+      <span class="game-icon">📔</span>
+      <div class="game-info">
+        <strong>Mutos</strong>
+        <small>Retrouve le mot du jour</small>
+      </div>
+    </a>
+
+    <a href="https://mathos-game.netlify.app/" target="_blank" rel="noopener" class="game-card active-game">
+      <span class="game-icon">🔢</span>
+      <div class="game-info">
+        <strong>Mathos</strong>
+        <small>Résous l'équation du jour</small>
+      </div>
+    </a>
+
+    <!-- Jeux à venir (Grisés / Inactifs) -->
+
+
+    <div class="game-card coming-soon">
+      <span class="game-icon">🌍</span>
+      <div class="game-info">
+        <strong>Géographos</strong>
+        <small>Bientôt disponible</small>
+      </div>
+    </div>
+
+    <div class="game-card coming-soon">
+      <span class="game-icon">🧀</span>
+      <div class="game-info">
+        <strong>Miamos</strong>
+        <small>Bientôt disponible</small>
+      </div>
+    </div>
+
+    </div>
+  </div>
+
+  <footer>
+  <p>Créé par <a href="https://instagram.com/thibr.p" target="_blank" rel="noopener noreferrer">Thibaldo</a></p>
+</footer>
+  <script src="script.js"></script>
+</body>
+</html>
